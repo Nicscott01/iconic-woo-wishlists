@@ -3,7 +3,7 @@
  * Plugin Name: Wishlists for WooCommerce by Iconic
  * Plugin URI: https://iconicwp.com/products/wishlists-for-woocommerce/
  * Description: Enable wishlists for your customers.
- * Version: 1.8.1
+ * Version: 1.8.1-textdomainfix
  * Author: Iconic
  * Author URI: https://iconicwp.com
  * Text Domain: iconic-ww
