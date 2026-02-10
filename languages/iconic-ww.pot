@@ -1,0 +1,716 @@
+# Copyright (C) 2025 iconic-woo-wishlists
+# This file is distributed under the same license as the iconic-woo-wishlists package.
+msgid ""
+msgstr ""
+"Project-Id-Version: iconic-woo-wishlists\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-04-28 17:55+0000\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: iconic-woo-wishlists.php:132, inc/class-core-settings.php:885
+msgid "Settings"
+msgstr ""
+
+#: inc/class-ajax.php:145
+msgid "An error occurred when adding that item. Please try again."
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-ajax.php:178
+msgid "Please enter a name for your %s."
+msgstr ""
+
+#: inc/class-ajax.php:170
+msgid "Please choose an existing %s."
+msgstr ""
+
+#. translators: %s product name.
+#: inc/class-ajax.php:201
+msgid "that variation of %s"
+msgstr ""
+
+#. translators: %1$s product name; %2$s title.
+#: inc/class-ajax.php:203
+msgid "You have already added %1$s to \"%2$s\"."
+msgstr ""
+
+#. translators: %1$s product name; %2$s link.
+#: inc/class-ajax.php:210
+msgid "%1$s was successfully added to %2$s."
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-ajax.php:222
+msgid "An error occurred while creating the %s. Please try again."
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-ajax.php:238
+msgid "Please enter a title for the %s."
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-ajax.php:272
+msgid "Your %s has been updated."
+msgstr ""
+
+#: inc/class-ajax.php:268, inc/class-ajax.php:261
+msgid "There was an issue updating your %s. Please try again."
+msgstr ""
+
+#: inc/class-ajax.php:257
+msgid "Your %s was created successfully."
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-ajax.php:312
+msgid "An error occurred when deleting the %s. Please try again."
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-ajax.php:336
+msgid "Your %s was deleted successfully."
+msgstr ""
+
+#: inc/class-ajax.php:348
+msgid "An error occurred when removing the product. Please try again."
+msgstr ""
+
+#. translators: %s product title.
+#: inc/class-ajax.php:372
+msgid "%s was removed successfully."
+msgstr ""
+
+#: inc/class-assets.php:55, templates/components/wishlist-meta.php:38, templates/loop/wishlists.php:69
+msgid "Delete"
+msgstr ""
+
+#: inc/class-assets.php:56
+msgid "Copied to clipboard!"
+msgstr ""
+
+#: inc/class-compat-product-table.php:40, inc/class-wishlists.php:82
+msgid "Wishlist"
+msgstr ""
+
+#: inc/class-core-license-uplink.php:142
+msgid "Changelog"
+msgstr ""
+
+#: inc/class-core-onboard.php:60, inc/class-core-onboard.php:69
+msgid "Get Started"
+msgstr ""
+
+#: inc/class-core-onboard.php:75
+msgid "Steps"
+msgstr ""
+
+#: inc/class-core-onboard.php:539
+msgid "Are you sure?"
+msgstr ""
+
+#: inc/class-core-onboard.php:540
+msgid "Are you sure you want to dismiss the Get Started tab? You won't be able to access it again."
+msgstr ""
+
+#: inc/class-core-onboard.php:542
+msgid "Yes"
+msgstr ""
+
+#: inc/class-core-onboard.php:543
+msgid "Cancel"
+msgstr ""
+
+#: inc/class-core-onboard.php:628
+msgid "Priority Support"
+msgstr ""
+
+#: inc/class-core-onboard.php:629
+msgid "Help is at hand if you face any issues."
+msgstr ""
+
+#: inc/class-core-onboard.php:633
+msgid "Get Help"
+msgstr ""
+
+#: inc/class-core-settings.php:335
+msgid "Getting Started"
+msgstr ""
+
+#: inc/class-core-settings.php:379
+msgid "Dashboard"
+msgstr ""
+
+#: inc/class-core-settings.php:386
+msgid "License &amp; Account Settings"
+msgstr ""
+
+#: inc/class-core-settings.php:392
+msgid "License Key"
+msgstr ""
+
+#: inc/class-core-settings.php:393
+msgid "Activate your license to get the latest updates and support."
+msgstr ""
+
+#: inc/class-core-settings.php:399
+msgid "Your Account"
+msgstr ""
+
+#: inc/class-core-settings.php:400
+msgid "Manage all of your Iconic plugins, supscriptions, renewals, and more."
+msgstr ""
+
+#: inc/class-core-settings.php:411, inc/class-core-settings.php:417
+msgid "Support"
+msgstr ""
+
+#: inc/class-core-settings.php:418
+msgid "Get premium support with a valid license."
+msgstr ""
+
+#: inc/class-core-settings.php:424
+msgid "Documentation"
+msgstr ""
+
+#: inc/class-core-settings.php:425
+msgid "Read the plugin documentation."
+msgstr ""
+
+#: inc/class-core-settings.php:762
+msgid "Works well with..."
+msgstr ""
+
+#: inc/class-core-settings.php:796
+msgid "Buy Plugin"
+msgstr ""
+
+#: inc/class-core-settings.php:799
+msgid "30 Day Money-Back Guarantee"
+msgstr ""
+
+#: inc/class-core-settings.php:832
+msgid "Submit Ticket"
+msgstr ""
+
+#: inc/class-core-settings.php:841
+msgid "Read Documentation"
+msgstr ""
+
+#: inc/class-core-settings.php:850
+msgid "Manage Your Account"
+msgstr ""
+
+#: inc/class-core-settings.php:885
+msgid "View settings"
+msgstr ""
+
+#. translators: The plugin name.
+#: inc/class-core-telemetry.php:162
+msgid "Opt in to help us enhance %s"
+msgstr ""
+
+#. translators: The user name and the plugin name.
+#: inc/class-core-telemetry.php:168
+msgid ""
+"Hi, %1$s! We'd love your help to improve %2$s. \n"
+"				By opting in, you'll share usage data from %2$s and future Iconic products with our team, allowing us to refine your experience. \n"
+"				As a bonus, we'll send you occasional product updates. \n"
+"				If you decide to skip this, no worries – %2$s will continue to work seamlessly for you."
+msgstr ""
+
+#: inc/class-core-telemetry.php:208
+msgid "I'm just deactivating temporarily."
+msgstr ""
+
+#: inc/class-core-telemetry.php:261
+msgid "Opt In"
+msgstr ""
+
+#. translators: The telemetry terms URL.
+#: inc/class-core-telemetry.php:263
+msgid "Help us improve this plugin by sharing <a href=\"%s\" target=\"_blank\">non-sensitive</a> data with us."
+msgstr ""
+
+#: inc/class-core-telemetry.php:295
+msgid "Sorry, you can't do that."
+msgstr ""
+
+#: inc/class-endpoints.php:525
+msgid "Find"
+msgstr ""
+
+#: inc/class-endpoints.php:528
+msgid "Your"
+msgstr ""
+
+#: inc/class-helpers.php:161
+msgid "Select a page..."
+msgstr ""
+
+#: inc/class-shortcodes.php:41
+msgid "Please select this page for wishlists in the settings."
+msgstr ""
+
+#: inc/class-wishlist.php:204
+msgid "Item"
+msgid_plural "Items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-wishlist.php:323
+msgid "Anonymous"
+msgstr ""
+
+#. translators: %1$s wishlist label; %2$s site title; %3$s url.
+#: inc/class-wishlist.php:402
+msgid "Check out my %1$s on %2$s %3$s"
+msgstr ""
+
+#: inc/class-wishlist.php:405
+msgid "Share on Twitter"
+msgstr ""
+
+#: inc/class-wishlist.php:412
+msgid "Share on Facebook"
+msgstr ""
+
+#: inc/class-wishlist.php:419
+msgid "Share on Google+"
+msgstr ""
+
+#. translators: %1$s wishlist label; %2$s site title; %3$s url.
+#: inc/class-wishlist.php:426
+msgid "Hey, Check out my %1$s on %2$s: %3$s"
+msgstr ""
+
+#. translators: %s email subject; %s email body.
+#: inc/class-wishlist.php:430
+msgid "Share via Email"
+msgstr ""
+
+#: inc/class-wishlists.php:81
+msgid "Wishlists"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-wishlists.php:110
+msgid "%s Archives"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-wishlists.php:112
+msgid "%s Attributes"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-wishlists.php:114
+msgid "Parent %s:"
+msgstr ""
+
+#. translators: %s wishlist labels.
+#: inc/class-wishlists.php:116
+msgid "All %s"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-wishlists.php:118
+msgid "Add New %s"
+msgstr ""
+
+#: inc/class-wishlists.php:119
+msgid "Add New"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-wishlists.php:121
+msgid "New %s"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-wishlists.php:123, templates/modal/edit-wishlist.php:25
+msgid "Edit %s"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-wishlists.php:125
+msgid "Update %s"
+msgstr ""
+
+#. translators: %s wishlist label.
+#. translators: %s wishlist labels.
+#: inc/class-wishlists.php:127, inc/class-wishlists.php:129
+msgid "View %s"
+msgstr ""
+
+#. translators: %s wishlist labels.
+#: inc/class-wishlists.php:131
+msgid "Search %s"
+msgstr ""
+
+#: inc/class-wishlists.php:132
+msgid "Not found"
+msgstr ""
+
+#: inc/class-wishlists.php:133
+msgid "Not found in Trash"
+msgstr ""
+
+#: inc/class-wishlists.php:134
+msgid "Featured Image"
+msgstr ""
+
+#: inc/class-wishlists.php:135
+msgid "Set featured image"
+msgstr ""
+
+#: inc/class-wishlists.php:136
+msgid "Remove featured image"
+msgstr ""
+
+#: inc/class-wishlists.php:137
+msgid "Use as featured image"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-wishlists.php:139
+msgid "Uploaded to this %s"
+msgstr ""
+
+#. translators: %s wishlist labels.
+#: inc/class-wishlists.php:142
+msgid "%s navigation"
+msgstr ""
+
+#. translators: %s wishlist labels.
+#: inc/class-wishlists.php:144
+msgid "Filter %s"
+msgstr ""
+
+#. translators: %s 'Default'; %s wishlist label.
+#: inc/class-wishlists.php:256
+msgid "Default"
+msgstr ""
+
+#: inc/class-wishlists.php:513
+msgid "Public"
+msgstr ""
+
+#: inc/class-wishlists.php:514
+msgid "Anyone can search for and see this wishlist. You can also use the sharing link."
+msgstr ""
+
+#: inc/class-wishlists.php:517
+msgid "Private"
+msgstr ""
+
+#: inc/class-wishlists.php:518
+msgid "Only you can see this wishlist."
+msgstr ""
+
+#: inc/class-wishlists.php:546
+msgid "There are no wishlists to see."
+msgstr ""
+
+#: inc/class-wishlists.php:544
+msgid "There are no wishlists to see for \"%s\"."
+msgstr ""
+
+#: inc/class-wishlists.php:537
+msgid "You have not created any wishlists yet."
+msgstr ""
+
+#: inc/class-wishlists.php:551
+msgid "Create a wishlist"
+msgstr ""
+
+#: inc/class-wishlists.php:567, templates/loop/wishlists.php:35
+msgid "Items"
+msgstr ""
+
+#: inc/class-wishlists.php:568, templates/loop/wishlists.php:38
+msgid "Privacy"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: inc/class-wishlists.php:601
+msgid "%s Items"
+msgstr ""
+
+#: inc/class-wishlists.php:615, inc/class-wishlists.php:625, templates/loop/wishlist-items.php:16
+msgid "This wishlist is currently empty."
+msgstr ""
+
+#: inc/class-wishlists.php:652, templates/loop/wishlist-items.php:47
+msgid "Product"
+msgstr ""
+
+#. translators: %s - 'Added'; %s item added.
+#: inc/class-wishlists.php:653, templates/loop/wishlist-items.php:116
+msgid "Added"
+msgstr ""
+
+#: inc/class-wishlists.php:755
+msgid "View"
+msgstr ""
+
+#: inc/admin/settings.php:26
+msgid "General"
+msgstr ""
+
+#: inc/admin/settings.php:31
+msgid "Buttons"
+msgstr ""
+
+#: inc/admin/settings.php:39
+msgid "Page Settings"
+msgstr ""
+
+#: inc/admin/settings.php:45
+msgid "Wishlist Page"
+msgstr ""
+
+#: inc/admin/settings.php:46
+msgid "Choose a page that holds the [iconic_ww_wishlists] shortcode. This page will also be given the endpoints of /view and /find."
+msgstr ""
+
+#: inc/admin/settings.php:57
+msgid "Positions"
+msgstr ""
+
+#: inc/admin/settings.php:63
+msgid "Product Page Button Position"
+msgstr ""
+
+#: inc/admin/settings.php:64
+msgid "Where should the \"Add to Wishlist\" button appear on the single product page?"
+msgstr ""
+
+#: inc/admin/settings.php:64
+msgid "If you choose \"None\" you will need to add the [iconic_ww_add_to_wishlist] shortcode to your product page manually."
+msgstr ""
+
+#: inc/admin/settings.php:68, inc/admin/settings.php:82, inc/admin/settings.php:117, inc/admin/settings.php:131, inc/admin/settings.php:143
+msgid "None"
+msgstr ""
+
+#: inc/admin/settings.php:69, inc/admin/settings.php:86
+msgid "After \"Add to Cart\" Button"
+msgstr ""
+
+#: inc/admin/settings.php:70
+msgid "After Product Title"
+msgstr ""
+
+#: inc/admin/settings.php:71
+msgid "Before Description"
+msgstr ""
+
+#: inc/admin/settings.php:72
+msgid "After Description"
+msgstr ""
+
+#: inc/admin/settings.php:77
+msgid "Shop Page Button Position"
+msgstr ""
+
+#: inc/admin/settings.php:83
+msgid "Before Link"
+msgstr ""
+
+#: inc/admin/settings.php:84
+msgid "After Thumbnail"
+msgstr ""
+
+#: inc/admin/settings.php:85
+msgid "After Title"
+msgstr ""
+
+#: inc/admin/settings.php:95
+msgid "Style"
+msgstr ""
+
+#: inc/admin/settings.php:101
+msgid "\"Add to Wishlist\" Type"
+msgstr ""
+
+#: inc/admin/settings.php:102
+msgid "Should the \"Add to Wishlist\" button be displayed as a standard link, or a styled button?"
+msgstr ""
+
+#: inc/admin/settings.php:106
+msgid "Link"
+msgstr ""
+
+#: inc/admin/settings.php:107
+msgid "Button"
+msgstr ""
+
+#: inc/admin/settings.php:112
+msgid "\"Add to Wishlist\" Icon"
+msgstr ""
+
+#: inc/admin/settings.php:118
+msgid "Heart"
+msgstr ""
+
+#: inc/admin/settings.php:119
+msgid "Star"
+msgstr ""
+
+#: inc/admin/settings.php:120, inc/admin/settings.php:132
+msgid "Plus"
+msgstr ""
+
+#: inc/admin/settings.php:121, inc/admin/settings.php:133
+msgid "Plus Circle"
+msgstr ""
+
+#: inc/admin/settings.php:126
+msgid "\"Create Wishlist\" Icon"
+msgstr ""
+
+#: inc/admin/settings.php:138
+msgid "Search Icon"
+msgstr ""
+
+#: inc/admin/settings.php:144
+msgid "Magnifying Glass"
+msgstr ""
+
+#. translators: Wishlist label.
+#. translators: %s wishlist label.
+#: templates/components/add-to-wishlist-button.php:50, templates/modal/add-to-wishlist.php:28, templates/modal/add-to-wishlist.php:80
+msgid "Add to %s"
+msgstr ""
+
+#: templates/components/cross-sells.php:20
+msgid "You may also like..."
+msgstr ""
+
+#: templates/components/edit-wishlist.php:40
+msgid "Save Changes"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: templates/components/edit-wishlist.php:38, templates/loop/wishlists.php:26, templates/modal/create-wishlist.php:16
+msgid "Create %s"
+msgstr ""
+
+#. translators: Wishlist label.
+#: templates/components/form-row-name.php:19
+msgid "%s Name:"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: templates/components/form-row-name.php:27
+msgid "E.g. My %s"
+msgstr ""
+
+#. translators: Wishlist label.
+#: templates/components/form-row-status.php:32
+msgid "%s Privacy:"
+msgstr ""
+
+#: templates/components/form-row-user.php:26
+msgid "Your Name"
+msgstr ""
+
+#: templates/components/form-row-user.php:31
+msgid "Your Email"
+msgstr ""
+
+#: templates/components/search-wishlists.php:15
+msgid "Find a wishlist"
+msgstr ""
+
+#: templates/components/search-wishlists.php:16
+msgid "Enter a name or email..."
+msgstr ""
+
+#: templates/components/search-wishlists.php:19
+msgid "Search"
+msgstr ""
+
+#: templates/components/wishlist-meta.php:33, templates/loop/wishlists.php:64
+msgid "Edit"
+msgstr ""
+
+#: templates/loop/wishlist-items.php:48
+msgid "Price"
+msgstr ""
+
+#: templates/loop/wishlist-items.php:76
+msgid "Remove this item"
+msgstr ""
+
+#: templates/loop/wishlists.php:34
+msgid "List Name"
+msgstr ""
+
+#: templates/loop/wishlists.php:36
+msgid "Date Created"
+msgstr ""
+
+#: templates/loop/wishlists.php:41
+msgid "User"
+msgstr ""
+
+#: templates/loop/wishlists.php:98
+msgid "Previous"
+msgstr ""
+
+#: templates/loop/wishlists.php:99
+msgid "Next"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: templates/modal/add-to-wishlist.php:51
+msgid "Choose %s"
+msgstr ""
+
+#: templates/modal/add-to-wishlist.php:61
+msgid "Create New"
+msgstr ""
+
+#: templates/modal/add-to-wishlist.php:37
+msgid "Please log in to add an item to your %s."
+msgstr ""
+
+#: templates/modal/add-to-wishlist.php:42
+msgid "My Account"
+msgstr ""
+
+#. translators: %d number of items.
+#: templates/modal/delete-wishlist.php:22
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s wishlist label.
+#: templates/modal/delete-wishlist.php:28, templates/modal/delete-wishlist.php:46
+msgid "Delete %s"
+msgstr ""
+
+#. translators: %1$s wishlist title; %2$s number of items.
+#: templates/modal/delete-wishlist.php:38
+msgid "Are you sure you want to delete \"%1$s\", which contains %2$s?"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: templates/modal/share-wishlist.php:49
+msgid "Share %s"
+msgstr ""
+
+#. translators: %s wishlist label.
+#: templates/modal/share-wishlist.php:60
+msgid "Copy %s URL"
+msgstr ""
